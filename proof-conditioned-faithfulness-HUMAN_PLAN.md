@@ -9,7 +9,7 @@ We want to learn whether a proof-conditioned Lean system actually follows the pr
 
 For the same theorem, we will write two complete and correct informal proofs that use different mathematical strategies. We will hold the Lean theorem statement fixed, give the system proof A or proof B, and test whether its generated Lean proof changes strategy accordingly.
 
-The coding agent can build and run the infrastructure described in [proof-conditioned-faithfulness-EXECPLAN.md](proof-conditioned-faithfulness-EXECPLAN.md). Humans remain responsible for mathematical trust, benchmark labels, statistical commitments, spending approval, and paper claims.
+The coding agent can build and run the infrastructure described in [proof-conditioned-faithfulness-EXECPLAN.md](proof-conditioned-faithfulness-EXECPLAN.md). The source-discovery, extraction, Lean-statement, and review handoff for the 30 A/B pairs is defined in [proof-strategy-pair-JOINT-CURATION-PLAN.md](proof-strategy-pair-JOINT-CURATION-PLAN.md). Humans remain responsible for mathematical trust, benchmark labels, statistical commitments, spending approval, and paper claims.
 
 The submission goal remains a NeurIPS 2026 workshop. The official NeurIPS organizer schedule suggests August 29, 2026 Anywhere on Earth for workshop contributed-paper deadlines, but each workshop chooses its own deadline and paper rules. A matching workshop and its actual call have not yet been confirmed.
 

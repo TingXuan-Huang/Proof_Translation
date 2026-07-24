@@ -124,3 +124,14 @@
 - Audited Markdown heading spacing, required ExecPlan section presence, local file references, trailing whitespace, and the rule that ExecPlan checkboxes appear only in `Progress`.
 - Audited the implementation plan against `RESEARCH_CODE_STANDARD.md`: raw data is read-only, experiments record seeds/config/data versions, paper-bound code is promoted into `src/`, public interfaces are typed and documented, boundary invariants fail loudly, and Ruff/Pyright/pytest/Lean checks are required.
 - Discovered that this planning workspace has no `.git` directory. The server implementation must begin in a correctly scoped new or cloned repository; the plan explicitly warns against initializing Git in an unrelated server directory.
+
+## Joint Agent–Human Curation Plan
+
+- Added `proof-strategy-pair-JOINT-CURATION-PLAN.md` on 2026-07-23 to connect automated source discovery and Lean-statement preparation with human mathematical and provenance review.
+- The target is 30 approved A/B strategy pairs. The agent first discovers 45–60 candidates because some will fail source, equivalence, strategy-distinctness, copyright, duplication, or Lean-statement review.
+- Each proof strategy must be supported by an inspected, traceable, human-authored mathematical source. Preferred sources are published textbooks, peer-reviewed expositions, named university notes, mathematical-society publications, and verifiable mathematician-authored sites.
+- Search snippets, AI-generated sources, anonymous solution dumps, and model memory are not evidence.
+- The public dataset stores structured source-faithful paraphrases by default, with citations, precise locators, license state, and checksums. Restricted full-text snapshots stay out of the public repository.
+- The agent translates the shared theorem into a Lean proposition and records imports, toolchain, elaboration result, diagnostics, and hashes. No Lean proof is required during this 30-pair curation stage.
+- Human reviewers approve source quality, mathematical correctness, same-theorem equivalence, strategy distinctness, and informal-to-Lean fidelity. Reviews bind to exact record hashes; edits require a new version and reapproval.
+- The earlier plans require compiling reference Lean proofs at benchmark freeze. The new curation plan records this as a visible policy mismatch that the project lead must resolve before a core benchmark is called frozen.

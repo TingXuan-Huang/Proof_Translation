@@ -2,7 +2,7 @@
 
 ## Goal
 
-Produce two self-contained, checkbox-driven planning documents: an implementation-ready ExecPlan for a coding agent and a human plan for scientific decisions, annotation work, approvals, and unresolved research questions.
+Maintain a coordinated set of planning documents: an implementation-ready ExecPlan, a human decision plan, and a joint agent–human curation plan for sourcing, formalizing, reviewing, and freezing 30 A/B proof-strategy examples.
 
 ## Phases
 
@@ -13,6 +13,7 @@ Produce two self-contained, checkbox-driven planning documents: an implementatio
 - [x] Phase 5: Write `proof-conditioned-faithfulness-EXECPLAN.md`.
 - [x] Phase 6: Write `proof-conditioned-faithfulness-HUMAN_PLAN.md`.
 - [x] Phase 7: Audit both deliverables against `.agent/PLAN.md` and `RESEARCH_CODE_STANDARD.md`.
+- [x] Phase 8: Write and audit `proof-strategy-pair-JOINT-CURATION-PLAN.md`.
 
 ## Key Questions
 
@@ -32,6 +33,8 @@ Produce two self-contained, checkbox-driven planning documents: an implementatio
 - A second qualified human annotator is available.
 - NeurIPS 2026 workshops remain the submission goal, subject to verified calls and deadlines.
 - The deliverables are separate agent and human plans, both with dated progress checkboxes and decision logs.
+- The joint curation plan will target 30 human-approved A/B strategy pairs, with the agent sourcing a larger candidate pool from traceable human-authored mathematical sources.
+- Candidate-stage records require a parsable and elaborated Lean theorem statement but do not require a Lean proof.
 
 ## Errors Encountered
 
@@ -40,4 +43,4 @@ Produce two self-contained, checkbox-driven planning documents: an implementatio
 
 ## Status
 
-**Complete as of 2026-07-22** — both requested plans are written and audited. The ExecPlan contains the mandatory living-plan sections, keeps checkboxes inside Progress, defines implementation interfaces and validation commands, and incorporates the research-code standard. The Human Plan contains dated progress, approval gates, annotator duties, open Questions 38 and 44, server discovery, and the NeurIPS 2026 workshop target.
+**Complete as of 2026-07-23** — the three plans now cross-reference one another. The joint plan defines a 45–60 candidate discovery funnel leading to 30 human-approved A/B pairs, source reliability and copyright rules, versioned JSONL schemas, proposition-only Lean checking, review roles, rejection codes, batch workboards, and the unresolved synchronization decision about later reference Lean proofs.

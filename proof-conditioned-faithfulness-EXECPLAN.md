@@ -104,12 +104,13 @@ The current workspace contains planning and research-standard documents but no L
 
     proof-conditioned-faithfulness-EXECPLAN.md
     proof-conditioned-faithfulness-HUMAN_PLAN.md
+    proof-strategy-pair-JOINT-CURATION-PLAN.md
     RESEARCH_CODE_STANDARD.md
     big-tech-code-review-standards.md
     .agent/AGENT.md
     .agent/PLAN.md
 
-The agent must read the two planning documents and RESEARCH_CODE_STANDARD.md before coding. Raw source data and model responses are immutable. Experimental prototypes may begin under experiments, but any code used for paper numbers must be promoted into the typed source package with tests, boundary checks, and documentation.
+The agent must read all three planning documents and RESEARCH_CODE_STANDARD.md before coding. The joint curation plan is the authoritative workflow for agent source discovery, machine-processable extraction, Lean-statement drafting, and human promotion of the 30 A/B candidate pairs. Raw source data and model responses are immutable. Experimental prototypes may begin under experiments, but any code used for paper numbers must be promoted into the typed source package with tests, boundary checks, and documentation.
 
 Use the following target structure. If the server repository already has a compatible layout, adapt names minimally and record the mapping in the Decision Log rather than duplicating infrastructure.
 
@@ -480,6 +481,8 @@ Observable outcome: valid fixtures pass; every prohibited or altered theorem fai
 ### Milestone 3: Pilot benchmark and references
 
 Implement schema validation and curate five pilot pairs. Drafting may be agent-assisted, but humans must approve mathematical correctness, strategy separation, step roles, dependency edges, paraphrases, signatures, and reference proofs. Compile references in the pinned environment and audit axioms.
+
+Use proof-strategy-pair-JOINT-CURATION-PLAN.md for the upstream discovery, source verification, extraction, proposition-only Lean checking, and human handoff. That plan does not require Lean proofs to approve the 30-pair curation set. The project lead must resolve its explicitly recorded policy difference with this milestone's later reference-proof gate before labeling a core benchmark frozen.
 
 Observable outcome: data validate and lean check-references pass for all five items; a blinded second annotator can distinguish A and B by strategy; no pair is marked frozen without both approvals.
 
